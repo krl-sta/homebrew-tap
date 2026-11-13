@@ -1,6 +1,6 @@
 cask "december" do
-  version "1.0,112"
-  sha256 "1c972f4e2594a8f57dcdd0c75893749fc933093ceadb6c0b9aa1ac852d7a399b"
+  version "1.0,113"
+  sha256 "8c0aa4a5705c0888b89e8e0bfb8f10769c390ba1a123b7c6fe1232bba2f72587"
 
   url "https://github.com/krl-sta/December-updates/releases/download/#{version.csv.first}.#{version.csv.second}/December-#{version.csv.first}-#{version.csv.second}-arm64.dmg"
   name "December"
